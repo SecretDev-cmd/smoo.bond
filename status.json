@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:33:16Z",
+  "generated_at": "2026-12-10T20:09:15Z",
   "servers": [
     {
       "idx": 0,
@@ -10,8 +10,8 @@
     },
     {
       "idx": 1,
-      "status": "offline",
-      "error": "timed out",
+      "status": "online",
+      "latency_ms": 93,
       "country_name": "France",
       "country_code": "FR"
     },
