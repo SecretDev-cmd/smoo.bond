@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:54:22Z",
+  "generated_at": "2026-12-19T21:55:19Z",
   "servers": [
     {
       "idx": 0,
@@ -11,7 +11,7 @@
     {
       "idx": 1,
       "status": "offline",
-      "error": "timed out",
+      "error": "[Errno 113] No route to host",
       "country_name": "France",
       "country_code": "FR"
     },
