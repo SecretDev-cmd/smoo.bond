@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-25T20:15:16Z",
+  "generated_at": "2026-12-26T00:14:59Z",
   "servers": [
     {
       "idx": 0,
-      "status": "online",
-      "latency_ms": 577,
+      "status": "offline",
+      "error": "timed out",
       "country_name": "France",
       "country_code": "FR"
     },
     {
       "idx": 1,
-      "status": "offline",
-      "error": "timed out",
+      "status": "online",
+      "latency_ms": 92,
       "country_name": "France",
       "country_code": "FR"
     },
